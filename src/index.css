@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, SFMono-Regular, monospace;
+
+  --color-mt-primary: #0C1829;
+  --color-mt-primary-container: #101C2D;
+  --color-mt-on-primary-container: #D7E3FB;
+  --color-mt-secondary: #006A63;
+  --color-mt-secondary-hover: #00504A;
+  --color-mt-secondary-deep: #003733;
+  --color-mt-secondary-container: #D1F7F2;
+  --color-mt-secondary-bright: #80D5CB;
+  --color-mt-tertiary: #3C475A;
+  --color-mt-tertiary-container: #EBF1FF;
+  --color-mt-surface: #FFFFFF;
+  --color-mt-surface-low: #F5F7FA;
+  --color-mt-surface-container: #EDF1F7;
+  --color-mt-on-surface: #0C1829;
+  --color-mt-on-surface-variant: #444B59;
+  --color-mt-outline: #6C7587;
+  --color-mt-outline-variant: #CBD3E1;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+    color: var(--color-mt-on-surface);
+    background-color: var(--color-mt-surface);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-headline);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

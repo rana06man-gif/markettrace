@@ -1,0 +1,1424 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MarketTrace Data — IT Procurement &amp; Data Solutions for Growing Businesses</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1861733cff7e5f13===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#006A63',
+        'success': '#15803D',
+        'warning': '#B45309',
+        'error': '#BA1A1A',
+        'light-primary': '#0C1829',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#101C2D',
+        'light-on-primary-container': '#D7E3FB',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D1F7F2',
+        'light-on-secondary-container': '#003733',
+        'light-tertiary': '#3C475A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#EBF1FF',
+        'light-on-tertiary-container': '#101C2D',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#0C1829',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E4E9F2',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F7FA',
+        'light-surface-container': '#EDF1F7',
+        'light-surface-container-high': '#E4E9F2',
+        'light-surface-container-highest': '#D8E0EC',
+        'light-on-surface': '#0C1829',
+        'light-surface-variant': '#E1E5EE',
+        'light-on-surface-variant': '#444B59',
+        'light-outline': '#6C7587',
+        'light-outline-variant': '#CBD3E1',
+        'light-inverse-surface': '#0C1829',
+        'light-inverse-on-surface': '#F5F7FA',
+        'light-inverse-primary': '#BBC7DE',
+        'dark-primary': '#BBC7DE',
+        'dark-on-primary': '#0C1829',
+        'dark-primary-container': '#101C2D',
+        'dark-on-primary-container': '#D7E3FB',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#00504A',
+        'dark-on-secondary-container': '#D1F7F2',
+        'dark-tertiary': '#A0ACC2',
+        'dark-on-tertiary': '#101C2D',
+        'dark-tertiary-container': '#253143',
+        'dark-on-tertiary-container': '#D7E3FB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0C1829',
+        'dark-on-background': '#F5F7FA',
+        'dark-surface': '#0C1829',
+        'dark-surface-dim': '#08111E',
+        'dark-surface-bright': '#1A293F',
+        'dark-surface-container-lowest': '#08111E',
+        'dark-surface-container-low': '#101C2D',
+        'dark-surface-container': '#17253A',
+        'dark-surface-container-high': '#203048',
+        'dark-surface-container-highest': '#2A3C57',
+        'dark-on-surface': '#F5F7FA',
+        'dark-surface-variant': '#253143',
+        'dark-on-surface-variant': '#BBC7DE',
+        'dark-outline': '#8691A7',
+        'dark-outline-variant': '#3C475A',
+        'dark-inverse-surface': '#F5F7FA',
+        'dark-inverse-on-surface': '#0C1829',
+        'dark-inverse-primary': '#0C1829',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1. Sticky Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-light-surface border-b border-light-outline-variant shadow-sm">
+      <div class="max-w-6xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm text-light-primary">
+          <span class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">analytics</span>
+          </span>
+          <span class="font-headline text-title-lg text-light-primary tracking-tight" data-design-text-token="title-lg">MarketTrace Data</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="flex items-center gap-gutter-xl">
+          <a href="#services" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Services</a>
+          <a href="#how-we-work" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">How We Work</a>
+          <a href="#about" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">About</a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <!-- COMPONENT: button-primary -->
+        <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-light-secondary text-light-on-secondary font-label text-label-lg shadow-sm hover:bg-light-on-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Get a Quote</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 2. Hero Section -->
+      <section class="bg-light-primary text-light-on-primary py-section-lg">
+        <div class="max-w-6xl mx-auto px-page-margin grid grid-cols-12 gap-gutter-xl items-center">
+          <div class="col-span-7 flex flex-col gap-gutter-lg">
+            <h1 class="font-display text-display-lg text-light-on-primary text-balance" data-design-text-token="display-lg">
+              Reliable IT Procurement &amp; Data Solutions for Growing Businesses
+            </h1>
+            <p class="font-body text-body-lg text-light-on-primary-container max-w-prose text-pretty" data-design-text-token="body-lg">
+              One accountable B2B partner in India for office IT hardware, corporate admin supply, automated MIS reporting, custom CRMs, and business websites.
+            </p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-2">
+              <!-- COMPONENT: button-primary -->
+              <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-light-secondary text-light-on-secondary font-label text-label-lg shadow-sm hover:bg-light-on-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Get a Free Quote</span>
+              </a>
+              <!-- COMPONENT: button-secondary -->
+              <a href="#services" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-light-primary-container text-light-on-primary border border-light-on-primary-container font-label text-label-lg hover:bg-light-tertiary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">View Services</span>
+              </a>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-xl pt-4 border-t border-light-tertiary">
+              <div class="flex items-center gap-gutter-sm text-light-on-primary-container">
+                <span class="material-symbols-outlined text-[18px] text-dark-secondary" aria-hidden="true">verified</span>
+                <span class="font-label text-label-md" data-design-text-token="label-md">100% GST-Compliant Billing</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm text-light-on-primary-container">
+                <span class="material-symbols-outlined text-[18px] text-dark-secondary" aria-hidden="true">local_shipping</span>
+                <span class="font-label text-label-md" data-design-text-token="label-md">Pan-India Office Delivery</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm text-light-on-primary-container">
+                <span class="material-symbols-outlined text-[18px] text-dark-secondary" aria-hidden="true">schedule</span>
+                <span class="font-label text-label-md" data-design-text-token="label-md">24-Hour Quote Turnaround</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-span-5">
+            <div class="rounded-lg overflow-hidden border border-light-tertiary bg-light-primary-container shadow-lg">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCWyIF8tqz7dRHNN7brmkg4YGwWljUSQ26GUvYCvlNp4lJYcxh3iIA9SaZv90hoarPb0aO_Z2cKPRDyJ-Pln6AZrssOJTAHddH7JlngIeIJASiDg2Qi2TyAiVVVW9KXo1TXYIisqGle4CZ22R8_QEeR6vI5QY5zmfU4XImJ99qLix6m6F-qi24lEu8wcIo5P19WFtb1E9Xjka-6zNAt8raFerXoJbRNAEvllAvYAv_WwcRf2ZH-DS-Qi7NuEh1f" alt="Modern corporate office setup with business laptops and analytics monitors" class="w-full h-80 object-cover" data-stitch-original-src="796a4b157831d145===../../images/hero_it_data_office.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Services Section -->
+      <section id="services" class="bg-light-surface py-section-lg">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-section-sm">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Two Capabilities. One Dependable Partner.
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Equip your teams with reliable hardware and turn daily operational spreadsheets into clean, decision-ready systems.
+            </p>
+          </div>
+
+          <!-- Group 1: IT Hardware & Admin Procurement -->
+          <div class="flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+              <h3 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">
+                IT Hardware &amp; Admin Procurement
+              </h3>
+              <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Authorized Supply &amp; GST Invoicing</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-gutter-lg items-stretch">
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col gap-gutter-md">
+                <header class="flex items-start gap-gutter-md">
+                  <div class="w-11 h-11 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">laptop_mac</span>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <h4 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">IT Hardware Procurement</h4>
+                    <p class="font-body text-body-sm text-light-outline" data-design-text-token="body-sm">Laptops, workstations, servers &amp; networking</p>
+                  </div>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Commercial-grade laptops, desktops, monitors, routers, and firewall appliances sourced from authorized Indian distributors with manufacturer warranty.
+                </p>
+              </article>
+
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col gap-gutter-md">
+                <header class="flex items-start gap-gutter-md">
+                  <div class="w-11 h-11 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">inventory_2</span>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <h4 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Corporate Admin Supply</h4>
+                    <p class="font-body text-body-sm text-light-outline" data-design-text-token="body-sm">Office electronics, UPS, printers &amp; consumables</p>
+                  </div>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Consolidated procurement for office printers, conference room AV, power backup systems, accessories, and recurring workspace supplies under one vendor code.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Group 2: Data and Digital Solutions -->
+          <div class="flex flex-col gap-gutter-lg pt-2">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+              <h3 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">
+                Data &amp; Digital Solutions
+              </h3>
+              <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Reporting, Automation &amp; Custom Tools</span>
+            </div>
+
+            <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col gap-gutter-md">
+                <header class="flex items-start gap-gutter-md">
+                  <div class="w-11 h-11 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">assessment</span>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <h4 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">MIS Reporting</h4>
+                  </div>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Structured daily, weekly, and monthly management packs tracking sales, inventory, receivables, and branch performance.
+                </p>
+              </article>
+
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col gap-gutter-md">
+                <header class="flex items-start gap-gutter-md">
+                  <div class="w-11 h-11 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">database</span>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <h4 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Data Operations</h4>
+                  </div>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Clean data capture, catalog standardization, invoice digitization, and CRM hygiene handled by trained operations specialists.
+                </p>
+              </article>
+
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col gap-gutter-md">
+                <header class="flex items-start gap-gutter-md">
+                  <div class="w-11 h-11 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">table_chart</span>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <h4 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Excel Automation</h4>
+                  </div>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Eliminate manual copy-paste work with Power Query pipelines, VBA macros, and error-proof reconciliation templates.
+                </p>
+              </article>
+
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col gap-gutter-md">
+                <header class="flex items-start gap-gutter-md">
+                  <div class="w-11 h-11 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">hub</span>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <h4 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Custom CRM</h4>
+                  </div>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Lightweight lead tracking, follow-up reminders, and deal pipelines tailored to your sales workflow without per-seat bloat.
+                </p>
+              </article>
+
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col gap-gutter-md">
+                <header class="flex items-start gap-gutter-md">
+                  <div class="w-11 h-11 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">insights</span>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <h4 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">AI Dashboards</h4>
+                  </div>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Interactive Power BI and web dashboards with automated anomaly alerts and natural-language summaries for founders.
+                </p>
+              </article>
+
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col gap-gutter-md">
+                <header class="flex items-start gap-gutter-md">
+                  <div class="w-11 h-11 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">language</span>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <h4 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Business Websites</h4>
+                  </div>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Fast, mobile-responsive company websites and B2B lead-capture pages built for credibility and search visibility.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Data Explorer Search & Filter Interface -->
+      <section id="data-explorer" class="bg-light-surface-container-low py-section-lg border-t border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex items-end justify-between gap-gutter-xl">
+            <div class="max-w-2xl flex flex-col gap-gutter-sm">
+              <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Data &amp; Procurement Explorer
+              </h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Search and filter ready-to-deploy MIS templates, IT hardware bundles, and operational workflows.
+              </p>
+            </div>
+            <span id="explorer-count" class="font-mono text-mono-sm text-light-secondary tabular-nums shrink-0" data-design-text-token="mono-sm">
+              Showing 6 of 6 solutions
+            </span>
+          </div>
+
+          <!-- Search & Filter Controls -->
+          <div class="bg-light-surface rounded-lg border border-light-outline-variant p-5 shadow-sm flex flex-col gap-gutter-md">
+            <div class="grid grid-cols-12 gap-gutter-md items-center">
+              <div class="col-span-6">
+                <label class="relative flex items-center">
+                  <span class="sr-only">Search solutions</span>
+                  <span class="material-symbols-outlined text-[18px] text-light-outline absolute left-3.5 pointer-events-none" aria-hidden="true">search</span>
+                  <input id="explorer-search" type="search" placeholder="Search MIS templates, laptops, CRM, or GST workflows..." oninput="filterExplorer()" class="w-full rounded border border-light-outline-variant bg-light-surface pl-10 pr-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+                </label>
+              </div>
+
+              <div class="col-span-4">
+                <label class="relative flex items-center">
+                  <span class="sr-only">Filter by turnaround</span>
+                  <select id="explorer-timeline" onchange="filterExplorer()" class="w-full rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+                    <option value="all">Any Turnaround</option>
+                    <option value="24-hours">24-Hour Dispatch / Setup</option>
+                    <option value="3-5-days">3–5 Business Days</option>
+                    <option value="1-2-weeks">1–2 Weeks</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="col-span-2 flex justify-end">
+                <button type="button" onclick="resetExplorerFilters()" class="w-full inline-flex items-center justify-center gap-gutter-xs px-4 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-low font-label text-label-lg text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">restart_alt</span>
+                  <span data-design-text-token="label-lg">Reset</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Category Filter Chips -->
+            <div class="flex flex-wrap items-center gap-gutter-sm pt-2 border-t border-light-outline-variant" role="group" aria-label="Filter by category">
+              <button type="button" data-category="all" onclick="setExplorerCategory(&#39;all&#39;)" class="explorer-chip px-3.5 py-1.5 rounded-full font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change">All Solutions</button>
+              <button type="button" data-category="it-hardware" onclick="setExplorerCategory(&#39;it-hardware&#39;)" class="explorer-chip px-3.5 py-1.5 rounded-full font-label text-label-md bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:border-light-secondary transition-colors duration-state-change ease-state-change">IT Hardware</button>
+              <button type="button" data-category="mis-excel" onclick="setExplorerCategory(&#39;mis-excel&#39;)" class="explorer-chip px-3.5 py-1.5 rounded-full font-label text-label-md bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:border-light-secondary transition-colors duration-state-change ease-state-change">MIS &amp; Excel</button>
+              <button type="button" data-category="crm-ai" onclick="setExplorerCategory(&#39;crm-ai&#39;)" class="explorer-chip px-3.5 py-1.5 rounded-full font-label text-label-md bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:border-light-secondary transition-colors duration-state-change ease-state-change">CRM &amp; AI</button>
+              <button type="button" data-category="admin-supply" onclick="setExplorerCategory(&#39;admin-supply&#39;)" class="explorer-chip px-3.5 py-1.5 rounded-full font-label text-label-md bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:border-light-secondary transition-colors duration-state-change ease-state-change">Admin Supply</button>
+            </div>
+          </div>
+
+          <!-- Explorer Results Grid -->
+          <div id="explorer-grid" class="grid grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-component-id="card-action-explorer" data-component-type="card" data-component-variant="action" data-category="mis-excel" data-timeline="3-5-days" data-keywords="automated daily sales inventory mis excel power query reporting" class="explorer-item h-full bg-light-surface rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="px-2.5 py-1 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">MIS &amp; Excel</span>
+                  <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">3–5 Days</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Daily Sales &amp; Stock MIS</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Automated Excel + Power Query pack consolidating branch sales, stock aging, and receivables.
+                </p>
+              </div>
+              <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-between">
+                <a href="#contact" onclick="prefillRequirement(&#39;mis-excel&#39;)" class="font-label text-label-lg text-light-secondary hover:underline inline-flex items-center gap-1">
+                  <span data-design-text-token="label-lg">Request Template</span>
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action-explorer" data-component-type="card" data-component-variant="action" data-category="it-hardware" data-timeline="24-hours" data-keywords="startup laptop workstation bundle commercial thinkpad dell hp gst" class="explorer-item h-full bg-light-surface rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="px-2.5 py-1 rounded bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-md" data-design-text-token="label-md">IT Hardware</span>
+                  <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">24 Hours</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Team Laptop Bundle (10+)</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Commercial-grade laptops pre-configured with OS, warranty registration, and GST tax invoice.
+                </p>
+              </div>
+              <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-between">
+                <a href="#contact" onclick="prefillRequirement(&#39;it-hardware&#39;)" class="font-label text-label-lg text-light-secondary hover:underline inline-flex items-center gap-1">
+                  <span data-design-text-token="label-lg">Request Quote</span>
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action-explorer" data-component-type="card" data-component-variant="action" data-category="crm-ai" data-timeline="1-2-weeks" data-keywords="founder ai revenue receivables dashboard power bi anomaly alerts" class="explorer-item h-full bg-light-surface rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="px-2.5 py-1 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">CRM &amp; AI</span>
+                  <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">1–2 Weeks</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Founder Revenue Dashboard</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Interactive Power BI dashboard tracking cashflow, margin trends, and overdue client invoices.
+                </p>
+              </div>
+              <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-between">
+                <a href="#contact" onclick="prefillRequirement(&#39;crm-ai&#39;)" class="font-label text-label-lg text-light-secondary hover:underline inline-flex items-center gap-1">
+                  <span data-design-text-token="label-lg">Request Demo</span>
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action-explorer" data-component-type="card" data-component-variant="action" data-category="mis-excel" data-timeline="3-5-days" data-keywords="gst invoice digitization tally sync data operations reconciliation" class="explorer-item h-full bg-light-surface rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="px-2.5 py-1 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">MIS &amp; Excel</span>
+                  <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">3–5 Days</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">GST Invoice &amp; Tally Sync</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Structured vendor bill capture and automated GSTR-2B reconciliation ready for monthly filing.
+                </p>
+              </div>
+              <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-between">
+                <a href="#contact" onclick="prefillRequirement(&#39;mis-excel&#39;)" class="font-label text-label-lg text-light-secondary hover:underline inline-flex items-center gap-1">
+                  <span data-design-text-token="label-lg">Request Workflow</span>
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action-explorer" data-component-type="card" data-component-variant="action" data-category="crm-ai" data-timeline="1-2-weeks" data-keywords="b2b lead follow up crm pipeline whatsapp reminders sales" class="explorer-item h-full bg-light-surface rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="px-2.5 py-1 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">CRM &amp; AI</span>
+                  <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">1–2 Weeks</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">B2B Lead &amp; Deal CRM</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Zero-bloat custom CRM with inquiry capture, follow-up alerts, and team conversion metrics.
+                </p>
+              </div>
+              <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-between">
+                <a href="#contact" onclick="prefillRequirement(&#39;crm-ai&#39;)" class="font-label text-label-lg text-light-secondary hover:underline inline-flex items-center gap-1">
+                  <span data-design-text-token="label-lg">Request Demo</span>
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action-explorer" data-component-type="card" data-component-variant="action" data-category="admin-supply" data-timeline="24-hours" data-keywords="office printer ups annual supply pack conference av consumables" class="explorer-item h-full bg-light-surface rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="px-2.5 py-1 rounded bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-md" data-design-text-token="label-md">Admin Supply</span>
+                  <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">24 Hours</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Office Printer &amp; UPS Pack</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Multifunction printers, power backup units, and scheduled toner refills under one vendor code.
+                </p>
+              </div>
+              <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-between">
+                <a href="#contact" onclick="prefillRequirement(&#39;admin-supply&#39;)" class="font-label text-label-lg text-light-secondary hover:underline inline-flex items-center gap-1">
+                  <span data-design-text-token="label-lg">Request Quote</span>
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+
+          <!-- Empty State -->
+          <div id="explorer-empty" class="hidden bg-light-surface rounded-md border border-light-outline-variant p-8 text-center flex-col items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[32px] text-light-outline" aria-hidden="true">search_off</span>
+            <p class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">No matching solutions found</p>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Try clearing your filters or send us your custom requirement in the form below.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Data Visualization Dashboard -->
+      <section id="dashboard-preview" class="bg-light-surface py-section-lg border-t border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex items-end justify-between gap-gutter-xl">
+            <div class="max-w-2xl flex flex-col gap-gutter-sm">
+              <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Interactive MIS &amp; Procurement Dashboard
+              </h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Switch views and reporting periods to preview how MarketTrace Data turns branch spreadsheets and hardware orders into live executive visibility.
+              </p>
+            </div>
+            <a href="#contact" onclick="prefillRequirement(&#39;crm-ai&#39;)" class="font-label text-label-lg text-light-secondary hover:underline inline-flex items-center gap-1 shrink-0">
+              <span data-design-text-token="label-lg">Build This for Your Team</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- Dashboard Container -->
+          <div class="bg-light-surface-container-low rounded-lg border border-light-outline-variant p-6 shadow-sm flex flex-col gap-gutter-lg">
+            <!-- Top Toolbar -->
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md pb-4 border-b border-light-outline-variant">
+              <div class="inline-flex items-center gap-1 p-1 rounded bg-light-surface border border-light-outline-variant" role="tablist" aria-label="Dashboard view">
+                <button type="button" role="tab" aria-selected="true" data-dash-tab="mis" onclick="setDashboardView(&#39;mis&#39;)" class="dash-tab px-4 py-2 rounded font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change">
+                  MIS &amp; Revenue
+                </button>
+                <button type="button" role="tab" aria-selected="false" data-dash-tab="hardware" onclick="setDashboardView(&#39;hardware&#39;)" class="dash-tab px-4 py-2 rounded font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                  IT Hardware Fleet
+                </button>
+              </div>
+
+              <div class="flex items-center gap-gutter-md">
+                <span id="dash-status-pill" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">sync</span>
+                  <span>GST &amp; Tally Synced</span>
+                </span>
+                <label class="flex items-center gap-gutter-sm">
+                  <span class="sr-only">Reporting period</span>
+                  <select id="dash-period" onchange="renderDashboard()" class="rounded border border-light-outline-variant bg-light-surface px-3.5 py-2 font-label text-label-md text-light-on-surface focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+                    <option value="q4">Q4 FY26 (Jan–Mar)</option>
+                    <option value="q3">Q3 FY26 (Oct–Dec)</option>
+                    <option value="30d">Last 30 Days</option>
+                  </select>
+                </label>
+              </div>
+            </div>
+
+            <!-- 3 KPI Cards -->
+            <div class="grid grid-cols-3 gap-gutter-md items-stretch">
+              <div class="bg-light-surface rounded-md border border-light-outline-variant p-5 flex flex-col gap-1">
+                <span id="kpi-1-label" class="font-label text-label-md text-light-outline" data-design-text-token="label-md">Monthly Revenue Tracked</span>
+                <span id="kpi-1-val" class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">₹48.6L</span>
+                <span id="kpi-1-sub" class="font-body text-body-sm text-light-secondary tabular-nums" data-design-text-token="body-sm">+14.2% vs prior period</span>
+              </div>
+
+              <div class="bg-light-surface rounded-md border border-light-outline-variant p-5 flex flex-col gap-1">
+                <span id="kpi-2-label" class="font-label text-label-md text-light-outline" data-design-text-token="label-md">Receivables Collected</span>
+                <span id="kpi-2-val" class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">92.4%</span>
+                <span id="kpi-2-sub" class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">₹3.7L pending &lt; 15 days</span>
+              </div>
+
+              <div class="bg-light-surface rounded-md border border-light-outline-variant p-5 flex flex-col gap-1">
+                <span id="kpi-3-label" class="font-label text-label-md text-light-outline" data-design-text-token="label-md">Manual Effort Saved</span>
+                <span id="kpi-3-val" class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">38 hrs/mo</span>
+                <span id="kpi-3-sub" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Automated daily MIS pack</span>
+              </div>
+            </div>
+
+            <!-- Chart + Branch Breakdown -->
+            <div class="grid grid-cols-12 gap-gutter-lg items-stretch">
+              <div class="col-span-7 bg-light-surface rounded-md border border-light-outline-variant p-5 flex flex-col justify-between gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-0.5">
+                    <h3 id="chart-title" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Monthly Trend (in ₹ Lakhs)</h3>
+                    <p id="chart-subtitle" class="font-body text-body-sm text-light-outline" data-design-text-token="body-sm">Click any bar to inspect period detail</p>
+                  </div>
+                  <span id="chart-selected-readout" class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">Mar: ₹48.6L</span>
+                </div>
+
+                <!-- Interactive Bar Chart -->
+                <div id="dash-bars" class="grid grid-cols-6 gap-gutter-md items-end h-48 pt-4 border-b border-light-outline-variant pb-2">
+                  <!-- Populated by renderDashboard() -->
+                </div>
+              </div>
+
+              <div class="col-span-5 bg-light-surface rounded-md border border-light-outline-variant p-5 flex flex-col gap-gutter-md">
+                <div class="flex flex-col gap-0.5">
+                  <h3 id="breakdown-title" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Branch Contribution</h3>
+                  <p id="breakdown-subtitle" class="font-body text-body-sm text-light-outline" data-design-text-token="body-sm">Share across active Indian offices</p>
+                </div>
+
+                <div id="dash-breakdown" class="flex flex-col gap-gutter-md">
+                  <!-- Populated by renderDashboard() -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. How We Work Section -->
+      <section id="how-we-work" class="bg-light-surface-container-low py-section-lg border-y border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              How We Work
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              A straightforward four-step workflow designed to keep your procurement and data projects moving on schedule.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-4 gap-gutter-lg items-stretch">
+            <div class="h-full bg-light-surface rounded-md border border-light-outline-variant p-6 flex flex-col gap-gutter-md">
+              <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit_note</span>
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Step 1</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Share Requirement</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Send your hardware specs, office supply list, or data workflow challenge via form, email, or WhatsApp.
+                </p>
+              </div>
+            </div>
+
+            <div class="h-full bg-light-surface rounded-md border border-light-outline-variant p-6 flex flex-col gap-gutter-md">
+              <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">request_quote</span>
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Step 2</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Get Quote</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Receive a clear, itemized GST proposal with pricing, timelines, and warranty or scope details within 24 hours.
+                </p>
+              </div>
+            </div>
+
+            <div class="h-full bg-light-surface rounded-md border border-light-outline-variant p-6 flex flex-col gap-gutter-md">
+              <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">rocket_launch</span>
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Step 3</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Delivery or Execution</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  We dispatch verified hardware to your office or build and deploy your MIS, CRM, or dashboard on schedule.
+                </p>
+              </div>
+            </div>
+
+            <div class="h-full bg-light-surface rounded-md border border-light-outline-variant p-6 flex flex-col gap-gutter-md">
+              <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">support_agent</span>
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Step 4</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Ongoing Support</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">
+                  Count on responsive post-delivery warranty coordination, report updates, and team training as you grow.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Why Choose Us Section -->
+      <section id="about" class="bg-light-surface py-section-lg">
+        <div class="max-w-6xl mx-auto px-page-margin grid grid-cols-12 gap-gutter-xl items-start">
+          <div class="col-span-5 flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Why Growing Teams Choose MarketTrace Data
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Built for Indian SMEs, corporate offices, and startups that value clarity, speed, and accountability over agency fluff.
+            </p>
+          </div>
+
+          <div class="col-span-7 grid grid-cols-2 gap-gutter-lg items-stretch">
+            <div class="h-full bg-light-surface-container-low rounded-md border border-light-outline-variant p-6 flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm text-light-secondary">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">receipt_long</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Transparent Pricing</h3>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Itemized quotes with clear GST breakdowns, hardware part numbers, and fixed project milestones—no surprise add-ons.
+              </p>
+            </div>
+
+            <div class="h-full bg-light-surface-container-low rounded-md border border-light-outline-variant p-6 flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm text-light-secondary">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">bolt</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Quick Turnaround</h3>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Same-day responses on urgent procurement requests and rapid sprint delivery for MIS and dashboard builds.
+              </p>
+            </div>
+
+            <div class="h-full bg-light-surface-container-low rounded-md border border-light-outline-variant p-6 flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm text-light-secondary">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">handshake</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Single Partner</h3>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Consolidate IT hardware, admin supplies, and data operations under one reliable vendor instead of juggling five agencies.
+              </p>
+            </div>
+
+            <div class="h-full bg-light-surface-container-low rounded-md border border-light-outline-variant p-6 flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm text-light-secondary">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">build_circle</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Practical Solutions</h3>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Tools and configurations sized for real-world Indian business teams—easy to adopt without heavy IT overhead.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Subscription & Retainer Billing Section -->
+      <section id="subscription-billing" class="bg-light-surface-container-low py-section-lg border-t border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-lg">
+            <div class="max-w-2xl flex flex-col gap-gutter-sm">
+              <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Retainer Plans &amp; GST Billing
+              </h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Predictable monthly retainers for ongoing MIS reporting, data operations, and priority IT procurement—with full GST input tax credit.
+              </p>
+            </div>
+
+            <!-- Billing Cycle Toggle -->
+            <div class="inline-flex items-center gap-1 p-1 rounded bg-light-surface border border-light-outline-variant" role="group" aria-label="Billing cycle">
+              <button type="button" data-billing="monthly" onclick="setBillingCycle(&#39;monthly&#39;)" class="billing-toggle px-4 py-2 rounded font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change">
+                Monthly
+              </button>
+              <button type="button" data-billing="annual" onclick="setBillingCycle(&#39;annual&#39;)" class="billing-toggle px-4 py-2 rounded font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                Annual (Save 15%)
+              </button>
+            </div>
+          </div>
+
+          <!-- 3 Plan Cards -->
+          <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Plan 1: Starter MIS -->
+            <article data-component-id="card-action-plan" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Starter MIS</h3>
+                  <span class="px-2.5 py-1 rounded bg-light-surface-container-low text-light-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Small Teams</span>
+                </div>
+                <div class="flex items-baseline gap-1.5">
+                  <span class="plan-price font-headline text-headline-lg text-light-primary tabular-nums" data-monthly="₹14,999" data-annual="₹12,750" data-design-text-token="headline-lg">₹14,999</span>
+                  <span class="font-body text-body-sm text-light-outline" data-design-text-token="body-sm">/ month + 18% GST</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Automated weekly MIS packs and Excel reconciliation for single-office teams.
+                </p>
+                <ul class="flex flex-col gap-2.5 pt-2 border-t border-light-outline-variant">
+                  <li class="flex items-center gap-2 font-body text-body-sm text-light-on-surface">
+                    <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">check_circle</span>
+                    <span>Weekly automated MIS &amp; sales pack</span>
+                  </li>
+                  <li class="flex items-center gap-2 font-body text-body-sm text-light-on-surface">
+                    <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">check_circle</span>
+                    <span>1 branch or warehouse data feed</span>
+                  </li>
+                  <li class="flex items-center gap-2 font-body text-body-sm text-light-on-surface">
+                    <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">check_circle</span>
+                    <span>Monthly GST tax invoice (HSN 9983)</span>
+                  </li>
+                </ul>
+              </div>
+              <footer>
+                <a href="#contact" onclick="selectPlanForQuote(&#39;Starter MIS&#39;)" class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded border border-light-outline-variant bg-light-surface text-light-primary font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Choose Starter MIS</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Plan 2: Growth Partner (Recommended) -->
+            <article data-component-id="card-action-plan" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface rounded-md border-2 border-light-secondary p-6 shadow-sm flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Growth Partner</h3>
+                  <span class="px-2.5 py-1 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Most Popular</span>
+                </div>
+                <div class="flex items-baseline gap-1.5">
+                  <span class="plan-price font-headline text-headline-lg text-light-primary tabular-nums" data-monthly="₹34,999" data-annual="₹29,750" data-design-text-token="headline-lg">₹34,999</span>
+                  <span class="font-body text-body-sm text-light-outline" data-design-text-token="body-sm">/ month + 18% GST</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Daily MIS dashboards, custom CRM, and priority IT hardware procurement desk.
+                </p>
+                <ul class="flex flex-col gap-2.5 pt-2 border-t border-light-outline-variant">
+                  <li class="flex items-center gap-2 font-body text-body-sm text-light-on-surface">
+                    <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">check_circle</span>
+                    <span>Daily MIS + Founder AI Dashboard</span>
+                  </li>
+                  <li class="flex items-center gap-2 font-body text-body-sm text-light-on-surface">
+                    <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">check_circle</span>
+                    <span>Up to 5 branches &amp; Tally/GSTR sync</span>
+                  </li>
+                  <li class="flex items-center gap-2 font-body text-body-sm text-light-on-surface">
+                    <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">check_circle</span>
+                    <span>Priority hardware quotes &amp; Net-15 PO terms</span>
+                  </li>
+                </ul>
+              </div>
+              <footer>
+                <a href="#contact" onclick="selectPlanForQuote(&#39;Growth Partner&#39;)" class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-light-secondary text-light-on-secondary font-label text-label-lg shadow-sm hover:bg-light-on-secondary-container transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Choose Growth Partner</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Plan 3: Enterprise Desk -->
+            <article data-component-id="card-action-plan" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Enterprise Desk</h3>
+                  <span class="px-2.5 py-1 rounded bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-md" data-design-text-token="label-md">Multi-City</span>
+                </div>
+                <div class="flex items-baseline gap-1.5">
+                  <span class="plan-price font-headline text-headline-lg text-light-primary tabular-nums" data-monthly="₹74,999" data-annual="₹63,750" data-design-text-token="headline-lg">₹74,999</span>
+                  <span class="font-body text-body-sm text-light-outline" data-design-text-token="body-sm">/ month + 18% GST</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Dedicated data operations specialist with pan-India hardware rollout and AMC.
+                </p>
+                <ul class="flex flex-col gap-2.5 pt-2 border-t border-light-outline-variant">
+                  <li class="flex items-center gap-2 font-body text-body-sm text-light-on-surface">
+                    <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">check_circle</span>
+                    <span>Dedicated data ops &amp; CRM engineer</span>
+                  </li>
+                  <li class="flex items-center gap-2 font-body text-body-sm text-light-on-surface">
+                    <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">check_circle</span>
+                    <span>Unlimited branches &amp; ERP connectors</span>
+                  </li>
+                  <li class="flex items-center gap-2 font-body text-body-sm text-light-on-surface">
+                    <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">check_circle</span>
+                    <span>SLA-backed WhatsApp &amp; phone support</span>
+                  </li>
+                </ul>
+              </div>
+              <footer>
+                <a href="#contact" onclick="selectPlanForQuote(&#39;Enterprise Desk&#39;)" class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded border border-light-outline-variant bg-light-surface text-light-primary font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Choose Enterprise Desk</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+
+          <!-- Billing & Payment Methods Bar -->
+          <div class="bg-light-surface rounded-md border border-light-outline-variant p-5 flex flex-wrap items-center justify-between gap-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] text-light-secondary" aria-hidden="true">verified_user</span>
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                All plans include GSTIN tax invoicing, cancel-anytime monthly terms, and zero setup lock-in.
+              </span>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <span class="px-3 py-1 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">UPI / NEFT / RTGS</span>
+              <span class="px-3 py-1 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Corporate Cards</span>
+              <span class="px-3 py-1 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">PO Net-15 Terms</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Contact Section -->
+      <section id="contact" class="bg-light-surface py-section-lg border-t border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-page-margin grid grid-cols-12 gap-gutter-xl items-start">
+          <div class="col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Tell Us What You Need
+              </h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Share your hardware quantity, admin supply list, or data reporting goal. We will reply with a clear quote within one business day.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <!-- COMPONENT: button-with-icon -->
+              <a href="mailto:hello@markettracedata.com" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+                <span data-design-text-token="label-lg">Email hello@markettracedata.com</span>
+              </a>
+
+              <!-- COMPONENT: button-with-icon-secondary -->
+              <a href="https://wa.me/919820000000" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon-secondary" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded bg-light-secondary text-light-on-secondary font-label text-label-lg hover:bg-light-on-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Chat on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-span-7 bg-light-surface rounded-lg border border-light-outline-variant p-8 shadow-sm">
+            <form id="quote-form" class="flex flex-col gap-gutter-lg" onsubmit="handleQuoteSubmit(event)">
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <!-- COMPONENT: input-field-text -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Full Name</span>
+                  <input type="text" name="name" required placeholder="e.g. Rajesh Sharma" class="w-full rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+                </label>
+
+                <!-- COMPONENT: input-field-icon -->
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Phone or Email</span>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined text-[18px] text-light-outline absolute left-3.5 pointer-events-none" aria-hidden="true">call</span>
+                    <input type="text" name="contact" required placeholder="+91 98200 00000 or name@company.in" class="w-full rounded border border-light-outline-variant bg-light-surface pl-10 pr-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+                  </div>
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Requirement</span>
+                <select name="requirement" class="w-full rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+                  <option value="it-hardware">IT Hardware Procurement</option>
+                  <option value="admin-supply">Corporate Admin Supply</option>
+                  <option value="mis-excel">MIS Reporting &amp; Excel Automation</option>
+                  <option value="crm-ai">Custom CRM &amp; AI Dashboards</option>
+                  <option value="website">Business Website</option>
+                  <option value="other">Combined / Multiple Services</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Message</span>
+                <textarea name="message" rows="3" required placeholder="Share quantity, city, or a brief summary of your reporting or software need..." class="w-full rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-secondary focus:ring-1 focus:ring-light-secondary"></textarea>
+              </label>
+
+              <div class="flex items-center justify-between gap-gutter-md">
+                <span id="form-status" class="font-body text-body-sm text-light-secondary hidden" role="status" data-design-text-token="body-sm">
+                  Thank you — your requirement has been received. We will respond within 1 business day.
+                </span>
+                <!-- COMPONENT: button-primary -->
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="ml-auto inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-light-secondary text-light-on-secondary font-label text-label-lg shadow-sm hover:bg-light-on-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Send Requirement</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 7. Footer -->
+    <footer class="bg-light-primary text-light-on-primary py-section-sm border-t border-light-tertiary">
+      <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-gutter-lg">
+        <div class="flex items-start justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-sm">
+            <span class="font-headline text-title-lg text-light-on-primary" data-design-text-token="title-lg">MarketTrace Data</span>
+            <p class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">
+              Reliable IT hardware procurement, corporate admin supply, and practical data solutions for growing Indian businesses.
+            </p>
+          </div>
+
+          <nav aria-label="Footer quick links" class="flex items-center gap-gutter-xl">
+            <a href="#services" class="font-label text-label-md text-light-on-primary-container hover:text-light-on-primary" data-design-text-token="label-md">Services</a>
+            <a href="#how-we-work" class="font-label text-label-md text-light-on-primary-container hover:text-light-on-primary" data-design-text-token="label-md">How We Work</a>
+            <a href="#about" class="font-label text-label-md text-light-on-primary-container hover:text-light-on-primary" data-design-text-token="label-md">About</a>
+            <a href="#contact" class="font-label text-label-md text-light-on-primary-container hover:text-light-on-primary" data-design-text-token="label-md">Contact</a>
+            <a href="../terms-and-conditions/TermsAndConditions.html" class="font-label text-label-md text-light-on-primary-container hover:text-light-on-primary" data-design-text-token="label-md">Terms &amp; Conditions</a>
+          </nav>
+        </div>
+
+        <div class="pt-6 border-t border-light-tertiary flex items-center justify-between">
+          <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">
+            © 2026 MarketTrace Data. All rights reserved.
+          </span>
+          <span class="font-mono text-mono-sm text-light-on-primary-container" data-design-text-token="mono-sm">
+            GST-Compliant B2B Partner • India
+          </span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    var activeExplorerCategory = 'all';
+
+    function setExplorerCategory(category) {
+      activeExplorerCategory = category;
+      var chips = document.querySelectorAll('.explorer-chip');
+      chips.forEach(function (chip) {
+        if (chip.getAttribute('data-category') === category) {
+          chip.classList.remove('bg-light-surface-container-low', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant');
+          chip.classList.add('bg-light-primary', 'text-light-on-primary');
+        } else {
+          chip.classList.remove('bg-light-primary', 'text-light-on-primary');
+          chip.classList.add('bg-light-surface-container-low', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant');
+        }
+      });
+      filterExplorer();
+    }
+
+    function filterExplorer() {
+      var query = (document.getElementById('explorer-search').value || '').toLowerCase().trim();
+      var timeline = document.getElementById('explorer-timeline').value;
+      var items = document.querySelectorAll('.explorer-item');
+      var visibleCount = 0;
+
+      items.forEach(function (item) {
+        var cat = item.getAttribute('data-category');
+        var itemTimeline = item.getAttribute('data-timeline');
+        var text = (item.textContent + ' ' + (item.getAttribute('data-keywords') || '')).toLowerCase();
+
+        var matchesCat = activeExplorerCategory === 'all' || cat === activeExplorerCategory;
+        var matchesTimeline = timeline === 'all' || itemTimeline === timeline;
+        var matchesQuery = !query || text.indexOf(query) !== -1;
+
+        if (matchesCat && matchesTimeline && matchesQuery) {
+          item.classList.remove('hidden');
+          visibleCount += 1;
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+
+      var countEl = document.getElementById('explorer-count');
+      if (countEl) {
+        countEl.textContent = 'Showing ' + visibleCount + ' of ' + items.length + ' solutions';
+      }
+
+      var emptyEl = document.getElementById('explorer-empty');
+      var gridEl = document.getElementById('explorer-grid');
+      if (emptyEl && gridEl) {
+        if (visibleCount === 0) {
+          emptyEl.classList.remove('hidden');
+          emptyEl.classList.add('flex');
+          gridEl.classList.add('hidden');
+        } else {
+          emptyEl.classList.add('hidden');
+          emptyEl.classList.remove('flex');
+          gridEl.classList.remove('hidden');
+        }
+      }
+    }
+
+    function resetExplorerFilters() {
+      document.getElementById('explorer-search').value = '';
+      document.getElementById('explorer-timeline').value = 'all';
+      setExplorerCategory('all');
+    }
+
+    function prefillRequirement(value) {
+      var selectEl = document.querySelector('#quote-form select[name="requirement"]');
+      if (selectEl) {
+        selectEl.value = value;
+      }
+    }
+
+    var activeDashboardView = 'mis';
+    var selectedBarIndex = 5;
+
+    var dashboardData = {
+      mis: {
+        q4: {
+          status: 'GST & Tally Synced',
+          kpis: [
+            { label: 'Monthly Revenue Tracked', val: '₹48.6L', sub: '+14.2% vs prior quarter' },
+            { label: 'Receivables Collected', val: '92.4%', sub: '₹3.7L pending < 15 days' },
+            { label: 'Manual Effort Saved', val: '38 hrs/mo', sub: 'Automated daily MIS pack' }
+          ],
+          chartTitle: 'Monthly Revenue Trend (₹ Lakhs)',
+          unitPrefix: '₹',
+          unitSuffix: 'L',
+          bars: [
+            { label: 'Oct', value: 36.2 },
+            { label: 'Nov', value: 39.8 },
+            { label: 'Dec', value: 42.1 },
+            { label: 'Jan', value: 41.5 },
+            { label: 'Feb', value: 44.9 },
+            { label: 'Mar', value: 48.6 }
+          ],
+          breakdownTitle: 'Branch Contribution',
+          breakdown: [
+            { name: 'Mumbai HQ', value: '₹19.4L', pct: 40 },
+            { name: 'Bengaluru Ops', value: '₹13.6L', pct: 28 },
+            { name: 'Delhi NCR', value: '₹9.7L', pct: 20 },
+            { name: 'Pune Hub', value: '₹5.9L', pct: 12 }
+          ]
+        },
+        q3: {
+          status: 'Q3 Audited Pack',
+          kpis: [
+            { label: 'Monthly Revenue Tracked', val: '₹42.1L', sub: '+9.6% vs Q2 FY26' },
+            { label: 'Receivables Collected', val: '89.8%', sub: '₹4.3L pending < 15 days' },
+            { label: 'Manual Effort Saved', val: '34 hrs/mo', sub: 'Automated daily MIS pack' }
+          ],
+          chartTitle: 'Quarterly Revenue Trend (₹ Lakhs)',
+          unitPrefix: '₹',
+          unitSuffix: 'L',
+          bars: [
+            { label: 'Jul', value: 31.0 },
+            { label: 'Aug', value: 33.4 },
+            { label: 'Sep', value: 35.1 },
+            { label: 'Oct', value: 36.2 },
+            { label: 'Nov', value: 39.8 },
+            { label: 'Dec', value: 42.1 }
+          ],
+          breakdownTitle: 'Branch Contribution',
+          breakdown: [
+            { name: 'Mumbai HQ', value: '₹17.2L', pct: 41 },
+            { name: 'Bengaluru Ops', value: '₹11.4L', pct: 27 },
+            { name: 'Delhi NCR', value: '₹8.4L', pct: 20 },
+            { name: 'Pune Hub', value: '₹5.1L', pct: 12 }
+          ]
+        },
+        '30d': {
+          status: 'Live Daily Refresh',
+          kpis: [
+            { label: '30-Day Revenue Tracked', val: '₹16.8L', sub: '+11.4% vs prior 30d' },
+            { label: 'Receivables Collected', val: '94.1%', sub: '₹0.98L pending < 7 days' },
+            { label: 'Reports Dispatched', val: '26 packs', sub: 'Zero manual errors' }
+          ],
+          chartTitle: 'Weekly Billing Velocity (₹ Lakhs)',
+          unitPrefix: '₹',
+          unitSuffix: 'L',
+          bars: [
+            { label: 'W1', value: 2.4 },
+            { label: 'W2', value: 2.7 },
+            { label: 'W3', value: 2.5 },
+            { label: 'W4', value: 2.9 },
+            { label: 'W5', value: 3.1 },
+            { label: 'W6', value: 3.2 }
+          ],
+          breakdownTitle: 'Branch Contribution',
+          breakdown: [
+            { name: 'Mumbai HQ', value: '₹6.9L', pct: 41 },
+            { name: 'Bengaluru Ops', value: '₹4.7L', pct: 28 },
+            { name: 'Delhi NCR', value: '₹3.2L', pct: 19 },
+            { name: 'Pune Hub', value: '₹2.0L', pct: 12 }
+          ]
+        }
+      },
+      hardware: {
+        q4: {
+          status: '100% Warranty Tracked',
+          kpis: [
+            { label: 'Units Delivered', val: '142 Units', sub: 'Laptops, desktops & UPS' },
+            { label: 'On-Time SLA', val: '97.2%', sub: 'Avg 3.4-day delivery' },
+            { label: 'GST Input Claimed', val: '100%', sub: 'Verified HSN invoices' }
+          ],
+          chartTitle: 'Monthly Hardware Dispatches (Units)',
+          unitPrefix: '',
+          unitSuffix: ' units',
+          bars: [
+            { label: 'Oct', value: 18 },
+            { label: 'Nov', value: 22 },
+            { label: 'Dec', value: 27 },
+            { label: 'Jan', value: 21 },
+            { label: 'Feb', value: 25 },
+            { label: 'Mar', value: 29 }
+          ],
+          breakdownTitle: 'Asset Category Mix',
+          breakdown: [
+            { name: 'Business Laptops', value: '74 units', pct: 52 },
+            { name: 'Monitors & Docks', value: '34 units', pct: 24 },
+            { name: 'Networking & Firewalls', value: '20 units', pct: 14 },
+            { name: 'UPS & Printers', value: '14 units', pct: 10 }
+          ]
+        },
+        q3: {
+          status: 'Q3 Fleet Audit Complete',
+          kpis: [
+            { label: 'Units Delivered', val: '118 Units', sub: 'Across 4 office hubs' },
+            { label: 'On-Time SLA', val: '95.8%', sub: 'Avg 3.8-day delivery' },
+            { label: 'GST Input Claimed', val: '100%', sub: 'Verified HSN invoices' }
+          ],
+          chartTitle: 'Quarterly Hardware Dispatches (Units)',
+          unitPrefix: '',
+          unitSuffix: ' units',
+          bars: [
+            { label: 'Jul', value: 15 },
+            { label: 'Aug', value: 19 },
+            { label: 'Sep', value: 17 },
+            { label: 'Oct', value: 18 },
+            { label: 'Nov', value: 22 },
+            { label: 'Dec', value: 27 }
+          ],
+          breakdownTitle: 'Asset Category Mix',
+          breakdown: [
+            { name: 'Business Laptops', value: '59 units', pct: 50 },
+            { name: 'Monitors & Docks', value: '30 units', pct: 25 },
+            { name: 'Networking & Firewalls', value: '18 units', pct: 15 },
+            { name: 'UPS & Printers', value: '11 units', pct: 10 }
+          ]
+        },
+        '30d': {
+          status: 'Active Dispatch Queue',
+          kpis: [
+            { label: 'Units Delivered', val: '36 Units', sub: '28 laptops, 8 monitors' },
+            { label: 'On-Time SLA', val: '100%', sub: 'Avg 2.9-day delivery' },
+            { label: 'GST Input Claimed', val: '100%', sub: 'Verified HSN invoices' }
+          ],
+          chartTitle: 'Weekly Hardware Dispatches (Units)',
+          unitPrefix: '',
+          unitSuffix: ' units',
+          bars: [
+            { label: 'W1', value: 4 },
+            { label: 'W2', value: 6 },
+            { label: 'W3', value: 5 },
+            { label: 'W4', value: 7 },
+            { label: 'W5', value: 6 },
+            { label: 'W6', value: 8 }
+          ],
+          breakdownTitle: 'Asset Category Mix',
+          breakdown: [
+            { name: 'Business Laptops', value: '20 units', pct: 56 },
+            { name: 'Monitors & Docks', value: '8 units', pct: 22 },
+            { name: 'Networking & Firewalls', value: '5 units', pct: 14 },
+            { name: 'UPS & Printers', value: '3 units', pct: 8 }
+          ]
+        }
+      }
+    };
+
+    function setDashboardView(view) {
+      activeDashboardView = view;
+      selectedBarIndex = 5;
+      var tabs = document.querySelectorAll('.dash-tab');
+      tabs.forEach(function (tab) {
+        var isActive = tab.getAttribute('data-dash-tab') === view;
+        tab.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        if (isActive) {
+          tab.classList.add('bg-light-primary', 'text-light-on-primary');
+          tab.classList.remove('text-light-on-surface-variant');
+        } else {
+          tab.classList.remove('bg-light-primary', 'text-light-on-primary');
+          tab.classList.add('text-light-on-surface-variant');
+        }
+      });
+      renderDashboard();
+    }
+
+    function selectDashboardBar(idx) {
+      selectedBarIndex = idx;
+      renderDashboard();
+    }
+
+    function renderDashboard() {
+      var periodEl = document.getElementById('dash-period');
+      var period = periodEl ? periodEl.value : 'q4';
+      var dataset = dashboardData[activeDashboardView][period];
+      if (!dataset) return;
+
+      var statusPill = document.getElementById('dash-status-pill');
+      if (statusPill) {
+        statusPill.querySelector('span:last-child').textContent = dataset.status;
+      }
+
+      for (var i = 0; i < 3; i++) {
+        document.getElementById('kpi-' + (i + 1) + '-label').textContent = dataset.kpis[i].label;
+        document.getElementById('kpi-' + (i + 1) + '-val').textContent = dataset.kpis[i].val;
+        document.getElementById('kpi-' + (i + 1) + '-sub').textContent = dataset.kpis[i].sub;
+      }
+
+      document.getElementById('chart-title').textContent = dataset.chartTitle;
+      document.getElementById('breakdown-title').textContent = dataset.breakdownTitle;
+
+      var maxVal = Math.max.apply(null, dataset.bars.map(function (b) { return b.value; }));
+      var activeBar = dataset.bars[selectedBarIndex] || dataset.bars[dataset.bars.length - 1];
+      document.getElementById('chart-selected-readout').textContent =
+        activeBar.label + ': ' + dataset.unitPrefix + activeBar.value + dataset.unitSuffix;
+
+      var barsContainer = document.getElementById('dash-bars');
+      barsContainer.innerHTML = dataset.bars.map(function (bar, idx) {
+        var heightPct = Math.max(18, Math.round((bar.value / maxVal) * 100));
+        var isSelected = idx === selectedBarIndex;
+        var barColor = isSelected ? 'bg-light-secondary' : 'bg-light-primary hover:bg-light-secondary';
+        var labelColor = isSelected ? 'text-light-secondary font-semibold' : 'text-light-outline';
+        return (
+          '<button type="button" onclick="selectDashboardBar(' + idx + ')" class="flex flex-col items-center justify-end gap-2 h-full group focus:outline-none">' +
+            '<span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">' + dataset.unitPrefix + bar.value + '</span>' +
+            '<div class="w-full flex items-end justify-center h-32">' +
+              '<div class="w-10 rounded-t ' + barColor + ' transition-colors duration-state-change ease-state-change" style="height: ' + heightPct + '%;"></div>' +
+            '</div>' +
+            '<span class="font-label text-label-md ' + labelColor + '">' + bar.label + '</span>' +
+          '</button>'
+        );
+      }).join('');
+
+      var breakdownContainer = document.getElementById('dash-breakdown');
+      breakdownContainer.innerHTML = dataset.breakdown.map(function (row) {
+        return (
+          '<div class="flex flex-col gap-1.5">' +
+            '<div class="flex items-center justify-between gap-2">' +
+              '<span class="font-body text-body-sm text-light-on-surface">' + row.name + '</span>' +
+              '<span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">' + row.value + ' (' + row.pct + '%)</span>' +
+            '</div>' +
+            '<div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">' +
+              '<div class="h-full rounded-full bg-light-secondary" style="width: ' + row.pct + '%;"></div>' +
+            '</div>' +
+          '</div>'
+        );
+      }).join('');
+    }
+
+    document.addEventListener('DOMContentLoaded', renderDashboard);
+
+    var activeBillingCycle = 'monthly';
+
+    function setBillingCycle(cycle) {
+      activeBillingCycle = cycle;
+      var buttons = document.querySelectorAll('.billing-toggle');
+      buttons.forEach(function (btn) {
+        if (btn.getAttribute('data-billing') === cycle) {
+          btn.classList.add('bg-light-primary', 'text-light-on-primary');
+          btn.classList.remove('text-light-on-surface-variant');
+        } else {
+          btn.classList.remove('bg-light-primary', 'text-light-on-primary');
+          btn.classList.add('text-light-on-surface-variant');
+        }
+      });
+
+      var prices = document.querySelectorAll('.plan-price');
+      prices.forEach(function (el) {
+        el.textContent = el.getAttribute('data-' + cycle);
+      });
+    }
+
+    function selectPlanForQuote(planName) {
+      var selectEl = document.querySelector('#quote-form select[name="requirement"]');
+      var msgEl = document.querySelector('#quote-form textarea[name="message"]');
+      if (selectEl) {
+        selectEl.value = 'other';
+      }
+      if (msgEl) {
+        msgEl.value = 'Interested in the ' + planName + ' retainer (' + activeBillingCycle + ' billing). Please share an itemized GST invoice.';
+      }
+    }
+
+    function handleQuoteSubmit(event) {
+      event.preventDefault();
+      var statusEl = document.getElementById('form-status');
+      if (statusEl) {
+        statusEl.classList.remove('hidden');
+      }
+      event.target.reset();
+    }
+  </script>
+
+
+</body></html>
